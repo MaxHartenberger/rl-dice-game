@@ -1,0 +1,3 @@
+# Default game parameters
+num_turns = 100
+die_faces = 20
